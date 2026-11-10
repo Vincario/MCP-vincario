@@ -1,11 +1,12 @@
 [project]
 name = "mcp-vincario"
-version = "0.1.0"
-description = "FastMCP server to access the Vincario API v3.2 for VIN decoding, stolen vehicle checks and market value estimation."
+version = "2.0.0"
+description = "FastMCP server to access the Vincario API v3.2 for VIN decoding, OEM lookups, stolen vehicle checks and market value estimation."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "fastmcp>=3.0",
+    "fastmcp>=4.1,<5",
     "httpx>=0.28.1",
-    "mcp[cli]>=1.19.0",
+    "pydantic>=2",
+    "starlette>=0.40",
 ]
